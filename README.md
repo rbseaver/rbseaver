@@ -14,7 +14,7 @@ I'm a software engineer, husband, and father of one human and [two cats](./cats.
 - 🪗 Cajun music. This is a recent obsession. I love the accordion and the fiddle. I've also started learning Cajun French, which was unexpected. I was never a big fan of French in school, *mais, asteur moi j'aime apprendre le français Cadien!*
 - 🪕 I play the banjo and guitar, and am teaching myself how to fiddle.
 
-💑 I am married and have a son who just turned 18. We also have two cats, Peter and Gwen. Yes, they're named after the characters in Spider-Man. Peter is a big orange tabby, and Gwen is a petite tuxedo cat.
+💑 I am married with one adult child. We also have two cats, Peter and Gwen. Yes, they're named after the characters in Spider-Man. Peter is a big orange tabby, and Gwen is a petite tuxedo cat.
 
 📺 The best TV show to ever air is Deadwood. I will fight you on this.
 
